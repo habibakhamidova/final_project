@@ -449,6 +449,3 @@ run_app()
 # you can leave either width or height out
 # convert -resize widthx coffee_machine.png coffee_machine.png
 # convert -resize xheight coffee_machine.png coffee_machine.png
-
-# ls shows you what's in your current directory
-# cd lets you change directories, for example: cd images
